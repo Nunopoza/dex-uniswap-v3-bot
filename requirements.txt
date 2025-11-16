@@ -1,4 +1,4 @@
-zcxweb3
+web3
 python-dotenv
 pandas
 rich
