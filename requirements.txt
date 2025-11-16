@@ -1,0 +1,4 @@
+zcxweb3
+python-dotenv
+pandas
+rich
